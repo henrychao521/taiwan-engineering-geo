@@ -432,6 +432,15 @@ const PHASES = [
     decisions: ['出處文字照 Esri World Imagery 目前公布的寫法', '題號欄只寫「題號」，不寫「第 X / Y 題」的樣板字'],
     outputs: ['explore.html、about.html、js/explore.js 的影像出處改為 Esri / Vantor / Earthstar Geographics', 'js/data.js：國家地震工程研究中心「震動台」改為「振動台」']
   },
+  {
+    tag: '段落 25', date: '2026-12-26', commit: '3399dda',
+    title: '換題與重新開始後，新照片一定在畫面上',
+    verbatim: '這邊專案都繼續執行和優化好嗎？',
+    verbatim2: '繼續吧',
+    context: 'iPhone 模擬器複查發現，按「下一題」後有時停在頁面下方，看不到新照片。',
+    decisions: ['捲動後 0.7 秒再確認一次位置，沒到位才補捲', '成績碼與檔名用當地時間'],
+    outputs: ['探索頁：換題、開新局後捲回照片', '未選位置時「確認猜測」顯示為淡色', '地圖縮放鈕的名稱改成中文「放大」「縮小」']
+  },
 ];
 /* ---- 渲染時間軸 ---- */
 (function render() {
