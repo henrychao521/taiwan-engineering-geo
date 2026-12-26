@@ -253,7 +253,7 @@ function makeDemoCodes() {
     });
     const totalScore = rounds.reduce((a, r) => a + r[2], 0);
     const obj = {
-      d: new Date().toISOString().slice(0, 16).replace('T', ' '),
+      d: new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 16).replace('T', ' '),   // 當地時間，和 explore.js 的成績碼一致
       m: 'E', t: 0, s: totalScore, k: 0, r: rounds,
     };
     const code = 'TWEG:' + btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
@@ -282,7 +282,7 @@ function downloadJsonHandler() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   const tag = include ? 'with-class' : 'profile';
-  const date = new Date().toISOString().slice(0, 10);
+  const date = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);   // 檔名用當地日期
   a.href = url;
   a.download = `tweg-${tag}-${date}.json`;
   document.body.appendChild(a); a.click(); a.remove();

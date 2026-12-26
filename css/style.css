@@ -190,7 +190,7 @@ h4 { font-size: 18px; line-height: 1.4; }
 
 /* ---------- 按鈕 ---------- */
 .btn {
-  display: inline-flex; align-items: center; gap: 8px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;   /* 撐滿整欄的按鈕文字要置中 */
   font-size: 16px; font-weight: 700;
   padding: 12px 22px;
   border-radius: var(--r);
@@ -199,6 +199,7 @@ h4 { font-size: 18px; line-height: 1.4; }
   transition: transform .12s, box-shadow .12s, background .12s;
 }
 .btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: .45; cursor: default; }   /* 還不能按（例：還沒選位置的「確認猜測」）要看得出來 */
 .btn-primary {
   background: var(--c-primary); color: #fff; box-shadow: var(--sh-sm);
 }

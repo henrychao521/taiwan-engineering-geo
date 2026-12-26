@@ -44,6 +44,12 @@ function handleCreate(e) {
   }
 }
 
+/* createdAt 存世界標準時間，畫面上顯示當地日期（早上 8 點前建立的不會變成前一天） */
+function localDay(iso) {
+  const t = new Date(iso || '');
+  return isNaN(t) ? '' : new Date(t - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+}
+
 /* ---------- 已建檔：資料 / 紀錄 / Drive ---------- */
 function showProfile(u) {
   $('createSec').style.display = 'none';
@@ -51,7 +57,7 @@ function showProfile(u) {
   $('hello').textContent = `嗨，${u.nick}！`;
   $('profMeta').innerHTML =
     `${u.gender || '不提供'}${u.age ? `・${u.age} 歲` : ''}` +
-    ` · 建立於 ${(u.createdAt || '').slice(0, 10)}`;
+    ` · 建立於 ${localDay(u.createdAt)}`;
 
   /* 統計 */
   const hist = u.history || [];

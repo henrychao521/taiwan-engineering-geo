@@ -18,9 +18,11 @@ const $ = id => document.getElementById(id);
 /* ---------- 猜測地圖：Leaflet + CartoDB Voyager ---------- */
 const TW_VIEW = [23.7, 120.95], TW_ZOOM = 7;
 const lmap = L.map('map', {
-  minZoom: 6, zoomControl: true, attributionControl: true,
+  minZoom: 6, zoomControl: false, attributionControl: true,
   maxBounds: [[20.4, 117.4], [26.9, 123.6]], maxBoundsViscosity: 0.85,
 }).setView(TW_VIEW, TW_ZOOM);
+// 縮放鈕自己加：Leaflet 內建的提示與報讀文字是英文（Zoom in／Zoom out）
+L.control.zoom({ zoomInTitle: '放大', zoomOutTitle: '縮小' }).addTo(lmap);
 // CARTO 免費底圖已改為需金鑰（無金鑰只回「API KEY REQUIRED」浮水印），改用內政部國土測繪中心臺灣通用電子地圖（中文地名、政府資料開放授權、免金鑰）；注意路徑是 {z}/{y}/{x}
 L.tileLayer('https://wmts.nlsc.gov.tw/wmts/EMAP/default/GoogleMapsCompatible/{z}/{y}/{x}', {
   maxZoom: 16, attribution: '© <a href="https://maps.nlsc.gov.tw/" target="_blank" rel="noopener">內政部國土測繪中心</a>',
@@ -637,7 +639,16 @@ function confirmGuess() {
 
 function nextRound() {
   idx++;
-  (idx >= roundCount) ? endGame() : loadRound();
+  if (idx >= roundCount) { endGame(); return; }
+  loadRound();
+  /* 手機單欄時「下一題」在地圖下面，換題後看不到新照片 → 捲回影像區；照片已經在畫面上（電腦兩欄）就不動 */
+  const panel = document.querySelector('.photo-panel'), bar = document.querySelector('.topbar');
+  const head = bar ? bar.offsetHeight : 0;      // 黏在上緣的頂列會蓋住照片，要多留它的高度
+  if (panel.getBoundingClientRect().top < head) {
+    panel.style.scrollMarginTop = head + 'px';
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    panel.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
+  }
 }
 
 function endGame() {
@@ -830,10 +841,16 @@ function escapeHtml(s) {
   }[c]));
 }
 
+/* 成績碼裡的時間是給老師看的：用當地時間。s.date 存的是世界標準時間（留著排序、比對用），直接切字串會慢 8 小時 */
+function localStamp(iso) {
+  const t = new Date(iso);
+  return new Date(t - t.getTimezoneOffset() * 60000).toISOString().slice(0, 16).replace('T', ' ');
+}
+
 function encodeCode(s) {
   /* 將整局成績打包成 base64（含每題索引 / 距離 / 追問結果），讓老師端可以還原統計 */
   const compact = {
-    d: s.date.slice(0, 16).replace('T', ' '),
+    d: localStamp(s.date),
     m: (s.mode === 'engineering' || s.mode === 'trial') ? 'E' : (s.mode === 'curated' ? 'C' : 'M'),
     t: s.theme, s: s.totalScore, k: s.deepMode ? 1 : 0,
     r: s.rounds.map(r => [

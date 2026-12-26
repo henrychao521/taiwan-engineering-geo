@@ -7,9 +7,10 @@
   if (!mapEl || typeof L === 'undefined' || typeof SITES === 'undefined') return;
 
   const map = L.map('introMap', {
-    minZoom: 6, zoomControl: true, attributionControl: true,
+    minZoom: 6, zoomControl: false, attributionControl: true,
     maxBounds: [[20.4, 117.4], [26.9, 123.6]], maxBoundsViscosity: 0.85,
   }).setView([23.7, 120.95], 7);
+  L.control.zoom({ zoomInTitle: '放大', zoomOutTitle: '縮小' }).addTo(map);   // 內建的提示文字是英文
 
   // CARTO 免費底圖已改為需金鑰（無金鑰只回「API KEY REQUIRED」浮水印），改用內政部國土測繪中心臺灣通用電子地圖（中文地名、政府資料開放授權、免金鑰）；注意路徑是 {z}/{y}/{x}
   L.tileLayer('https://wmts.nlsc.gov.tw/wmts/EMAP/default/GoogleMapsCompatible/{z}/{y}/{x}', {
