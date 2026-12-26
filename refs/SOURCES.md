@@ -61,7 +61,7 @@
 | 57 | 臺北流行音樂中心 | [臺北流行音樂中心](https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83) | wiki-57.jpg |
 | 58 | 臺北大巨蛋 | [臺北大巨蛋](https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B) | wiki-58.jpg |
 | 60 | 桃園市立圖書館新總館 | [桃園市立圖書館總館](https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E5%B8%82%E7%AB%8B%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%B8%BD%E9%A4%A8) | wiki-60.jpg |
-| 61 | 臺中綠美圖（建設中） | [臺中綠美圖](https://zh.wikipedia.org/wiki/%E8%87%BA%E4%B8%AD%E7%B6%A0%E7%BE%8E%E5%9C%96) | wiki-61.jpg |
+| 61 | 臺中綠美圖 | [臺中綠美圖](https://zh.wikipedia.org/wiki/%E8%87%BA%E4%B8%AD%E7%B6%A0%E7%BE%8E%E5%9C%96) | wiki-61.jpg |
 | 62 | 新北市立美術館 | [新北市美術館](https://zh.wikipedia.org/wiki/%E6%96%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8) | wiki-62.jpg |
 | 63 | 臺南美術館二館 | [臺南市美術館](https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8) | wiki-63.jpg |
 | 64 | 高雄車站（新站） | [高雄車站](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BB%8A%E7%AB%99) | wiki-64.jpg |
@@ -93,7 +93,7 @@
 | 101 | 國道一號 ETC 門架 (新竹) | [高速公路電子收費系統 (臺灣)](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9B%BB%E5%AD%90%E6%94%B6%E8%B2%BB%E7%B3%BB%E7%B5%B1_(%E8%87%BA%E7%81%A3)) | wiki-101.jpg |
 | 102 | 國道三號 ETC 門架 (大甲) | [高速公路電子收費系統 (臺灣)](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9B%BB%E5%AD%90%E6%94%B6%E8%B2%BB%E7%B3%BB%E7%B5%B1_(%E8%87%BA%E7%81%A3)) | wiki-102.jpg |
 | 103 | 臺北捷運文湖線 (高架段) | [文湖線](https://zh.wikipedia.org/wiki/%E6%96%87%E6%B9%96%E7%B7%9A) | wiki-103.jpg |
-| 104 | 桃園機場第三航廈PMS | [臺灣桃園國際機場第三航廈](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) | wiki-104.jpg |
+| 104 | 桃園機場旅客捷運系統(PMS) | [臺灣桃園國際機場第三航廈](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) | wiki-104.jpg |
 | 105 | 高雄輕軌 (真愛碼頭站) | [高雄環狀輕軌](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E7%92%B0%E7%8B%80%E8%BC%95%E8%BB%8C) | wiki-105.jpg |
 | 106 | 高雄港第七貨櫃中心 | [高雄港洲際貨櫃中心](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF%E6%B4%B2%E9%9A%9B%E8%B2%A8%E6%AB%83%E4%B8%AD%E5%BF%83) | wiki-106.jpg |
 | 107 | 貓空纜車 (轉角二站) | [貓空纜車](https://zh.wikipedia.org/wiki/%E8%B2%93%E7%A9%BA%E7%BA%9C%E8%BB%8A) | wiki-107.jpg |
@@ -106,7 +106,7 @@
 | 118 | 高鐵燕巢總機廠 | [燕巢總機廠](https://zh.wikipedia.org/wiki/%E7%87%95%E5%B7%A2%E7%B8%BD%E6%A9%9F%E5%BB%A0) | wiki-118.jpg |
 | 119 | 彰化扇形車庫 | [彰化扇形車庫](https://zh.wikipedia.org/wiki/%E5%BD%B0%E5%8C%96%E6%89%87%E5%BD%A2%E8%BB%8A%E5%BA%AB) | wiki-119.jpg |
 | 123 | 桃園機場塔台 | [臺灣桃園國際機場](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) | wiki-123.jpg |
-| 124 | 中部科學園區巨大機械 | [中部科學園區](https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%83%A8%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80) | wiki-124.jpg |
+| 124 | 中科巨大集團全球營運總部 | [中部科學園區](https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%83%A8%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80) | wiki-124.jpg |
 | 125 | 高雄岡山空軍官校 | [中華民國空軍軍官學校](https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D%E8%BB%8D%E5%AE%98%E5%AD%B8%E6%A0%A1) | wiki-125.jpg |
 | 126 | 新北環狀線 (十四張站) | [環狀線 (台北都會區)](https://zh.wikipedia.org/wiki/%E7%92%B0%E7%8B%80%E7%B7%9A_%28%E5%8F%B0%E5%8C%97%E9%83%BD%E6%9C%83%E5%8D%80%29) | wiki-126.jpg |
 | 127 | 臺北101 阻尼器觀景台 | [台北101](https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97101) | wiki-127.jpg |
@@ -114,7 +114,7 @@
 | 134 | 臺中麗寶樂園斷軌飛車 | [麗寶樂園渡假區](https://zh.wikipedia.org/wiki/%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E6%B8%A1%E5%81%87%E5%8D%80) | wiki-134.jpg |
 | 135 | 新北投溫泉博物館 (閥門) | [北投溫泉博物館](https://zh.wikipedia.org/wiki/%E5%8C%97%E6%8A%95%E6%BA%AB%E6%B3%89%E5%8D%9A%E7%89%A9%E9%A4%A8) | wiki-135.jpg |
 | 137 | 阿里山林鐵 (獨立山螺旋) | [阿里山林業鐵路](https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E5%B1%B1%E6%9E%97%E6%A5%AD%E9%90%B5%E8%B7%AF) | wiki-137.jpg |
-| 138 | 臺北大巨蛋活動屋頂機房 | [臺北大巨蛋](https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B) | wiki-138.jpg |
+| 138 | 臺北大巨蛋空調換氣系統 | [臺北大巨蛋](https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B) | wiki-138.jpg |
 | 139 | 臺北玉成抽水站 | [泵站](https://zh.wikipedia.org/wiki/%E6%B3%B5%E7%AB%99)（玉成抽水站無獨立條目，對應抽水站概念條目） | wiki-139.jpg |
 | 140 | 竹科旺宏電子總部 | [旺宏電子](https://zh.wikipedia.org/wiki/%E6%97%BA%E5%AE%8F%E9%9B%BB%E5%AD%90) | wiki-140.jpg |
 | 141 | 台中港三井摩天輪(台中之星) | [MITSUI OUTLET PARK 台中港](https://zh.wikipedia.org/wiki/MITSUI_OUTLET_PARK_%E5%8F%B0%E4%B8%AD%E6%B8%AF) | wiki-141.jpg |
@@ -126,7 +126,7 @@
 | 148 | 松山機場空橋 | [臺北松山機場](https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E6%9D%BE%E5%B1%B1%E6%A9%9F%E5%A0%B4) | wiki-148.jpg |
 | 151 | 清水地熱發電廠 | [清水地熱發電廠](https://zh.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%9C%B0%E7%86%B1%E7%99%BC%E9%9B%BB%E5%BB%A0) | wiki-151.jpg |
 | 152 | 沙崙綠能科技示範場域 | [沙崙智慧綠能科學城](https://zh.wikipedia.org/wiki/%E6%B2%99%E5%B4%99%E6%99%BA%E6%85%A7%E7%B6%A0%E8%83%BD%E7%A7%91%E5%AD%B8%E5%9F%8E) | wiki-152.jpg |
-| 153 | 日月光半導體(高雄廠) | [日月光半導體](https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%88%E5%85%89%E5%8D%8A%E5%B0%8E%E9%AB%94) | wiki-153.jpg |
+| 153 | 日月光半導體(高雄楠梓廠) | [日月光半導體](https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%88%E5%85%89%E5%8D%8A%E5%B0%8E%E9%AB%94) | wiki-153.jpg |
 | 154 | 台積電竹科 12 廠 | [台灣積體電路製造](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) | wiki-154.jpg |
 | 155 | 台積電南科 18 廠 | [台積電晶圓第18廠](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%99%B6%E5%9C%93%E7%AC%AC18%E5%BB%A0) | wiki-155.jpg |
 | 156 | 苗栗海洋竹南離岸風場 | [海洋離岸風力發電場](https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%B4%8B%E9%9B%A2%E5%B2%B8%E9%A2%A8%E5%8A%9B%E7%99%BC%E9%9B%BB%E5%A0%B4) | wiki-156.jpg |
@@ -148,7 +148,7 @@
 | 175 | 中研院量子電腦中心 | [中央研究院](https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E7%A0%94%E7%A9%B6%E9%99%A2) | wiki-175.jpg |
 | 176 | 高雄軟體園區 (鴻海研發) | [高雄軟體園區](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BB%9F%E9%AB%94%E5%9C%92%E5%8D%80) | wiki-176.jpg |
 | 177 | 竹南科學園區 (群創) | [群創光電](https://zh.wikipedia.org/wiki/%E7%BE%A4%E5%89%B5%E5%85%89%E9%9B%BB) | wiki-177.jpg |
-| 179 | 台船基隆廠 (風電基座) | [台灣國際造船](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%9C%8B%E9%9A%9B%E9%80%A0%E8%88%B9) | wiki-179.jpg |
+| 179 | 台船基隆廠 | [台灣國際造船](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%9C%8B%E9%9A%9B%E9%80%A0%E8%88%B9) | wiki-179.jpg |
 | 180 | 臺北南港生技園區 | [臺北生技園區](https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8C%97%E7%94%9F%E6%8A%80%E5%9C%92%E5%8D%80) | wiki-180.jpg |
 | 182 | 金門塔山發電廠 | [塔山發電廠](https://zh.wikipedia.org/wiki/%E5%A1%94%E5%B1%B1%E7%99%BC%E9%9B%BB%E5%BB%A0) | wiki-182.jpg |
 | 184 | 蘭嶼核廢料貯存場 | [蘭嶼貯存場](https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B6%BC%E8%B2%AF%E5%AD%98%E5%A0%B4) | wiki-184.jpg |

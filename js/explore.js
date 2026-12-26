@@ -54,7 +54,7 @@ function initSatMap() {
   }).setView([23.7, 120.95], 13);
   satLayer = L.tileLayer(SAT_TILE_URL, {
     maxZoom: 19, tileSize: 256, keepBuffer: 2, updateWhenZooming: false,
-    attribution: 'Esri, Maxar, Earthstar Geographics, USDA, USGS, AeroGRID, IGN',
+    attribution: 'Esri, Vantor, Earthstar Geographics, and the GIS User Community',
   }).addTo(satMap);
   /* 補一個十字標記（揭曉前看不到，揭曉時才打開 — 由 applyZoom 控制） */
   return satMap;
@@ -405,7 +405,7 @@ async function loadRound() {
       $('result').textContent = '看實景照，在地圖上點出這個工程地點的位置。';
     } else {
       current.imgType = 'sat';
-      $('photoCap').textContent = '🛰 衛星空照圖・Esri / Maxar / Earthstar Geographics';
+      $('photoCap').textContent = '🛰 衛星空照圖・Esri / Vantor / Earthstar Geographics';
       $('zoombar').classList.add('on');
       zoomIdx = 3;
       applyZoom();

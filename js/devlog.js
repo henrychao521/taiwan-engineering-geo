@@ -424,6 +424,14 @@ const PHASES = [
     decisions: ['改指地圖面板自己的標題「猜測地圖」，桌機雙欄與手機單欄都對得上'],
     outputs: ['explore.html：影像說明預設文字「在右側地圖上點出你的猜測」→「在「猜測地圖」上點出你的猜測」'],
   },
+  {
+    date: '2026-12-25', tag: '段落 24',
+    title: '衛星影像出處更新、用詞修正',
+    verbatim: '這邊專案都繼續執行和優化好嗎？',
+    context: '全站文字與出處再查一輪。衛星影像公司 Maxar 已更名為 Vantor，照 Esri 目前的標示更新。',
+    decisions: ['出處文字照 Esri World Imagery 目前公布的寫法', '題號欄只寫「題號」，不寫「第 X / Y 題」的樣板字'],
+    outputs: ['explore.html、about.html、js/explore.js 的影像出處改為 Esri / Vantor / Earthstar Geographics', 'js/data.js：國家地震工程研究中心「震動台」改為「振動台」']
+  },
 ];
 /* ---- 渲染時間軸 ---- */
 (function render() {
