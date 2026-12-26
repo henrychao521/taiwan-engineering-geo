@@ -335,6 +335,7 @@ function startGame(m, theme) {
   }
   $('roundTotal').textContent = roundCount;
   loadRound();
+  showPhoto();      // 從頁面下方按「再玩一次」開新局時也一樣
 }
 
 async function loadRound() {
@@ -637,18 +638,23 @@ function confirmGuess() {
   }
 }
 
+/* 手機單欄時「下一題」在地圖下面，換題後看不到新照片 → 捲回影像區；照片已經在畫面上（電腦兩欄）就不動。
+   換題時地圖、照片會重排，平滑捲動偶爾被打斷，所以過一下再看一次，還沒到就直接跳過去。 */
+function showPhoto() {
+  const panel = document.querySelector('.photo-panel'), bar = document.querySelector('.topbar');
+  const head = bar ? bar.offsetHeight : 0;      // 黏在上緣的頂列會蓋住照片，要多留它的高度
+  const off = () => { const y = panel.getBoundingClientRect().top; return y < head - 2 || y > innerHeight * 0.5; };
+  const go = behavior => { panel.style.scrollMarginTop = head + 'px'; panel.scrollIntoView({ block: 'start', behavior }); };
+  if (!off()) return;
+  go(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+  setTimeout(() => { if (off()) go('auto'); }, 700);
+}
+
 function nextRound() {
   idx++;
   if (idx >= roundCount) { endGame(); return; }
   loadRound();
-  /* 手機單欄時「下一題」在地圖下面，換題後看不到新照片 → 捲回影像區；照片已經在畫面上（電腦兩欄）就不動 */
-  const panel = document.querySelector('.photo-panel'), bar = document.querySelector('.topbar');
-  const head = bar ? bar.offsetHeight : 0;      // 黏在上緣的頂列會蓋住照片，要多留它的高度
-  if (panel.getBoundingClientRect().top < head) {
-    panel.style.scrollMarginTop = head + 'px';
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    panel.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
-  }
+  showPhoto();
 }
 
 function endGame() {
